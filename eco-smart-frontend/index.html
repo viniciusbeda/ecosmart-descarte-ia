@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <title>EcoSmart Descarte - IA Sustentável</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="app-container">
+      <header class="header">
+        <h1>EcoSmart Descarte</h1>
+        <p class="subtitle">
+          Descreva o resíduo e deixe a IA te ajudar a fazer o descarte correto.
+          🌱
+        </p>
+      </header>
+
+      <main class="main">
+        <section class="input-section">
+          <label for="descricao">Descrição do resíduo</label>
+          <textarea
+            id="descricao"
+            rows="4"
+            placeholder="Ex.: garrafa PET com resto de refrigerante, pilhas usadas, óleo de cozinha, vidro quebrado..."
+          ></textarea>
+
+          <button id="analisarBtn">Analisar descarte</button>
+
+          <p id="statusMsg" class="status-msg"></p>
+        </section>
+
+        <section id="resultadoSection" class="resultado-section hidden">
+          <h2>Resultado da análise</h2>
+
+          <div class="resultado-card">
+            <div class="resultado-item">
+              <span class="label">Resíduo descrito:</span>
+              <span id="resDescricao" class="value"></span>
+            </div>
+
+            <div class="resultado-item">
+              <span class="label">Tipo de resíduo:</span>
+              <span id="resTipo" class="value"></span>
+            </div>
+
+            <div class="resultado-item">
+              <span class="label">Reciclável?</span>
+              <span id="resReciclavel" class="value badge"></span>
+            </div>
+
+            <div class="resultado-item">
+              <span class="label">Lixeira / destino indicado:</span>
+              <span id="resLixeira" class="value"></span>
+            </div>
+
+            <div class="resultado-item">
+              <span class="label">Orientações de preparo:</span>
+              <span id="resOrientacoes" class="value"></span>
+            </div>
+
+            <div class="resultado-item educativo">
+              <span class="label">Dica educativa:</span>
+              <span id="resEducativo" class="value"></span>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <small
+          >Projeto Integrador – Disruptive Architectures: IoT e IA • EcoSmart
+          Descarte ♻️</small
+        >
+      </footer>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
